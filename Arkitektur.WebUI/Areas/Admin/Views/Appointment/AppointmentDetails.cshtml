@@ -1,0 +1,36 @@
+﻿@model UpdateAppointmentDto
+@{
+    ViewData["Title"] = "AppointmentDetails";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h3>Randevu Detayları</h3>
+
+<table class="table table-striped">
+	<tr>
+		<th>Ad Soyad :</th>
+		<td>@Model.NameSurname</td>
+	</tr>
+	<tr>
+		<th>Email :</th>
+		<td>@Model.Email</td>
+	</tr>
+	<tr>
+		<th>Telefon No :</th>
+		<td>@Model.PhoneNumber</td>
+	</tr>
+	<tr>
+		<th>Hizmet Türü :</th>
+		<td>@Model.ServiceName</td>
+	</tr>
+	<tr>
+		<th>Randevu Tarihi :</th>
+		<td>@Model.AppointmentDate</td>
+	</tr>
+	<tr>
+		<th> Mesaj :</th>
+		<td>@Model.Message</td>
+	</tr>
+</table>
+
+<a class="btn btn-outline-primary" href="/Admin/Appointment">Randevulara Geri Dön</a>

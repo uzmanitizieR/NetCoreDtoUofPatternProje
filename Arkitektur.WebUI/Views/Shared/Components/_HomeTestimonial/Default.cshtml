@@ -1,0 +1,25 @@
+﻿@model List<Arkitektur.WebUI.DTOs.TestimonialDtos.ResultTestimonialDto>
+@*
+    Home Testimonial 
+*@
+
+<div class="container-xxl py-5">
+	<div class="container">
+		<div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+			<h4 class="section-title">Referanslarımız</h4>
+			<h1 class="display-5 mb-4">Hizmetlerimize güvenen insanların yorumlarına göz atabilirsiniz.</h1>
+		</div>
+		<div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+			@foreach (var item in Model)
+			{
+				<div class="testimonial-item text-center" data-dot="<img class='img-fluid' src='@item.ImageUrl' alt=''>">
+					<p class="fs-5">@item.Comment</p>
+					<h3>@item.NameSurname</h3>
+					<span class="text-primary">@item.Title</span>
+				</div>
+
+			}
+
+		</div>
+	</div>
+</div>

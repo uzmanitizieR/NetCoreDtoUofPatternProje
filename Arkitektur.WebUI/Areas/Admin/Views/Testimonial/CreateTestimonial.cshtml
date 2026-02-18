@@ -1,0 +1,34 @@
+﻿@model CreateTestimonialDto
+@{
+    ViewData["Title"] = "CreateTestimonial";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h3>Yeni Referans Oluştur</h3>
+
+<form method="post" enctype="multipart/form-data">
+
+	<div class="form-group">
+		<label>Görsel Seçiniz</label>
+		<input type="file" asp-for="File" class="form-control" />
+		<span class="text-danger" asp-validation-for="File"></span>
+	</div>
+	<div class="form-group">
+		<label>Ad Soyad</label>
+		<input type="text" asp-for="NameSurname" class="form-control" />
+		<span class="text-danger" asp-validation-for="NameSurname"></span>
+	</div>
+	<div class="form-group">
+		<label>Unvan</label>
+		<input type="text" asp-for="Title" class="form-control" />
+		<span class="text-danger" asp-validation-for="Title"></span>
+	</div>
+	<div class="form-group">
+		<label>Yorum</label>
+		<textarea type="text" asp-for="Comment" class="form-control" rows="4"> </textarea>
+		<span class="text-danger" asp-validation-for="Comment"></span>
+	</div>
+	
+
+	<button class="btn btn-outline-primary"><i class="fa fa-save"></i>  Kaydet</button>
+</form>
